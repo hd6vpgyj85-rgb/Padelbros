@@ -109,7 +109,9 @@
   border: 1px solid var(--color-border);
   border-radius: 14px;
   overflow: hidden;
+  width: 100%;
   max-width: 420px;
+  margin: 0 auto;
 }
 
 .testimonial-photo-card__media {
@@ -129,6 +131,25 @@
 
 .testimonial-photo-card__body {
   padding: 20px;
+}
+
+@media (min-width: 768px) {
+  .testimonial-photo-card {
+    flex-direction: row;
+    max-width: 560px;
+  }
+
+  .testimonial-photo-card__media {
+    width: 200px;
+    aspect-ratio: 1 / 1;
+    flex: 0 0 auto;
+  }
+
+  .testimonial-photo-card__body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
 }
 
 .testimonials__error {
