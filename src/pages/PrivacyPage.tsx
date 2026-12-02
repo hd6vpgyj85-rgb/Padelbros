@@ -12,7 +12,7 @@ function PrivacyPage() {
       <div className="container">
         <span className="eyebrow legal-page__eyebrow">Padelbros</span>
         <h1 className="legal-page__title">Privacidad y cookies</h1>
-        <p className="legal-page__updated">Última actualización: 9 de septiembre de 2026</p>
+        <p className="legal-page__updated">Última actualización: 2 de diciembre de 2026</p>
         <p className="legal-page__intro">
           Esta página explica qué información recopilamos en padelbros.padelbrosmx26.workers.dev,
           cómo la usamos y qué herramientas hacen funcionar el sitio.
@@ -32,9 +32,16 @@ function PrivacyPage() {
           <section className="legal-page__section">
             <h2 className="legal-page__section-title">2. Cómo usamos tu información</h2>
             <p>
-              Usamos tus datos para procesar tu pedido, contactarte por WhatsApp sobre su estado
-              y, si nos das una reseña, mostrarla en el sitio una vez aprobada. No usamos tu
-              información para publicidad ni la vendemos a terceros.
+              La única información que recabamos es tu número de teléfono, correo y los demás
+              datos que tú nos proporcionas para hacer llegar tu pedido (nombre, dirección de
+              envío). Usamos esos datos exclusivamente para procesar y entregar tu compra y para
+              contactarte por WhatsApp sobre su estado. No les damos ningún otro uso: no los
+              usamos para publicidad, no los vendemos ni los compartimos con terceros ajenos a la
+              operación del pedido.
+            </p>
+            <p>
+              Si nos dejas una reseña, usamos tu nombre, comentario y foto (si la incluyes)
+              únicamente para mostrarla en el sitio una vez aprobada.
             </p>
           </section>
 
@@ -83,7 +90,21 @@ function PrivacyPage() {
           </section>
 
           <section className="legal-page__section">
-            <h2 className="legal-page__section-title">7. Tus derechos</h2>
+            <h2 className="legal-page__section-title">7. Tarjeta de fidelidad</h2>
+            <p>
+              Si participas en nuestro programa de fidelidad, usamos tu nombre y número de
+              teléfono para crear y vincular tu tarjeta de fidelidad y llevar el registro de tus
+              compras y recompensas. Esta información no se usa para ningún otro fin.
+            </p>
+            <p>
+              Si no estás de acuerdo con esto, puedes pedirnos en cualquier momento que eliminemos
+              tu tarjeta de fidelidad escribiéndonos por WhatsApp; la eliminaremos junto con el
+              registro de compras asociado a ella.
+            </p>
+          </section>
+
+          <section className="legal-page__section">
+            <h2 className="legal-page__section-title">8. Tus derechos</h2>
             <p>
               Puedes solicitar acceso, corrección o eliminación de tus datos personales en
               cualquier momento escribiéndonos por WhatsApp.
@@ -91,7 +112,7 @@ function PrivacyPage() {
           </section>
 
           <section className="legal-page__section">
-            <h2 className="legal-page__section-title">8. Cambios a esta política</h2>
+            <h2 className="legal-page__section-title">9. Cambios a esta política</h2>
             <p>
               Podemos actualizar esta política si cambian las herramientas o procesos del sitio.
               La fecha de la última actualización se indica al inicio de esta página.
@@ -99,7 +120,7 @@ function PrivacyPage() {
           </section>
 
           <section className="legal-page__section">
-            <h2 className="legal-page__section-title">9. Contacto</h2>
+            <h2 className="legal-page__section-title">10. Contacto</h2>
             <p>
               ¿Dudas sobre el manejo de tus datos?{" "}
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
